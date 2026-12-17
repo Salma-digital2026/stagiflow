@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>StagiFlow</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=IBM+Plex+Mono:wght@400;500&family=Public+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="sheets.css">
+</head>
+<body>
+
+<!-- Page de connexion -->
+<div class="login" id="login">
+  <div class="login-main">
+    <div class="logo" role="img" aria-label="StagiFlow">
+      <div class="wm"><span class="s">S</span><span class="t">tagi</span><span class="f">F</span><span class="l">low</span></div>
+      <svg class="sw" viewBox="0 0 150 10" preserveAspectRatio="none" aria-hidden="true"><path d="M2 6c14-7 24 5 38 0s24-5 38 0 24 5 38 0 20-3 32 0" fill="none" stroke="var(--brand)" stroke-width="2.6" stroke-linecap="round"/></svg>
+      <span class="tag2">Gestion des absences · OFPPT</span>
+    </div>
+    <form class="lform" id="lf" autocomplete="on"></form>
+  </div>
+  <div class="login-bot"><button class="theme" type="button"></button></div>
+</div>
+
+<!-- Application -->
+<div class="app" id="app" hidden>
+  <header class="sitehead">
+    <img class="lg" src="ofppt.webp" alt="OFPPT">
+    <div class="logo" role="img" aria-label="StagiFlow">
+      <div class="wm"><span class="s">S</span><span class="t">tagi</span><span class="f">F</span><span class="l">low</span></div>
+      <svg class="sw" viewBox="0 0 150 10" preserveAspectRatio="none" aria-hidden="true"><path d="M2 6c14-7 24 5 38 0s24-5 38 0 24 5 38 0 20-3 32 0" fill="none" stroke="var(--brand)" stroke-width="2.6" stroke-linecap="round"/></svg>
+      <span class="tag2">Gestion des absences · OFPPT</span>
+    </div>
+    <img class="lg" src="fmvs.webp" alt="Fondation Mohammed V pour la Solidarité">
+  </header>
+  <nav class="side" aria-label="Navigation">
+    <div id="nav" class="navlist"></div>
+    <div class="sidebtns"><button class="theme" type="button"></button><button class="theme" id="lock" type="button">Verrouiller</button></div>
+  </nav>
+  <main id="main"></main>
+</div>
+
+<input type="file" id="xlin" accept=".xlsx,.xls,.csv" hidden>
+<input type="file" id="bkin" accept=".json,application/json" hidden>
+<div id="toast" class="toast" hidden></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

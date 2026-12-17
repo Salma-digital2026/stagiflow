@@ -1,0 +1,28 @@
+/* StagiFlow — règles de base de la fenêtre d'impression (chargé avant sheets.css) */
+* { box-sizing: border-box; }
+body { font-family: Arial, Helvetica, sans-serif; color: #111; margin: 0; padding: 12mm; }
+.sheet { width: 100%; max-width: none; margin: 0; padding: 0; border: 0; box-shadow: none; background: #fff; color: #111; font-size: 12.5px; }
+.org { display: flex; justify-content: space-between; gap: 12px; border-bottom: 2px solid #111; padding-bottom: 6px; font-size: 10px; }
+h2 { font-size: 16px; text-align: center; margin: 10px 0 8px; }
+.meta { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; margin: 8px 0; font-size: 10px; }
+table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+th, td { border: 1px solid #777; padding: 6px; text-align: left; color: #111; }
+th { background: #eee; font-size: 9px; }
+.certt { font-size: 22px; letter-spacing: .08em; margin: 40px 0 28px; text-decoration: underline; }
+.certp { font-size: 14px; line-height: 1.9; margin: 16px 0; }
+.certinfo td { font-size: 14px; padding: 9px 10px; }
+.certinfo td:first-child { width: 36%; background: #eee; font-weight: bold; }
+@page { size: A4; margin: 10mm; }
+@media print { body { padding: 0; } tr { break-inside: avoid; } }
+
+.athd{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.athr{font-size:10px;text-align:right;font-weight:600}
+.attt{border:2px solid #111;font-weight:800;text-align:center;padding:8px 6px;margin:18px 0 10px;font-size:15px;letter-spacing:.03em}
+.atref{font-size:11px;margin:4px 0 12px}
+.atp{font-size:13px;line-height:1.7;margin:10px 0}
+.atr{display:flex;gap:10px;font-size:13px;margin:9px 0}
+.atl{flex:0 0 38%;font-style:italic;font-weight:600}
+.atv{flex:1}
+.atm{margin-left:24px}
+.atdt{text-align:right;font-size:13px;line-height:1.8;margin:26px 0 8px}
+.atsg{display:flex;justify-content:space-between;font-size:13px;font-weight:700;text-align:center;min-height:130px;margin-top:6px}

@@ -1,0 +1,66 @@
+/* StagiFlow — formats papier (feuille d'absence, convocation, EFM, EFF...). Utilisé dans l'aperçu ET dans la fenêtre d'impression. */
+.sheet{color:#111;font-family:Arial,Helvetica,sans-serif}
+.sheet b{font-weight:700}
+.sheet .ft{width:calc(100% - 2px);margin:0 1px;border-collapse:collapse}
+.sheet .ft.rows,.sheet .abs{table-layout:fixed}
+.sheet .ft th,.sheet .ft td{border:1px solid #111;padding:2px 5px;color:#111;background:transparent;font-size:1em;font-weight:400;text-align:left;text-transform:none;letter-spacing:0;white-space:normal;vertical-align:middle}
+.sheet .ft th{background:#c4c4c4;font-weight:700;font-style:italic;font-size:.88em;text-align:center;line-height:1.2;padding:5px 4px}
+.sheet .ft td.c{text-align:center}
+.sheet .ft.rows td{height:var(--rh,7mm)}
+.sheet .ft.pl th{background:#fff}
+.sheet .ft.pl td{height:9mm}
+.sheet .ft.pl td,.sheet .ft.rows td.sg0{padding:0 4px}
+.sheet .lgi{max-height:58px;max-width:90px;object-fit:contain;display:block}
+.sheet .eh-r .lgi{margin-left:auto}
+.sheet .lgt{font-weight:700;font-size:1.25em;letter-spacing:.05em}
+.sheet .sm{font-size:.8em;line-height:1.35;margin-top:2px;font-weight:600}
+.sheet .dt{letter-spacing:1px}
+.sheet .dl{border-bottom:1px dotted #111;height:1.3em;margin:0 6px}
+.sheet .fh{font-weight:700;font-style:italic;margin:14px 0 5px;text-decoration:underline}
+.sheet .eh{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+.sheet .eh-l,.sheet .eh-r{width:24%}
+.sheet .eh-c{flex:1;text-align:center;padding-top:4px}
+.sheet .t1{font-weight:700;font-style:italic;font-size:1.3em}
+.sheet .t2{font-weight:700;font-style:italic}
+.sheet .t3{font-weight:700;font-style:italic;text-align:center;margin:4px 0 10px}
+.sheet .em{display:flex;justify-content:space-between;gap:14px;margin:6px 0 10px;font-style:italic;font-weight:600}
+.sheet .em>div:first-child{flex:1.5}
+.sheet .em>div:last-child{flex:1}
+.sheet .em.ni{font-style:normal}
+.sheet .em p{margin:3px 0}
+.sheet .ck{width:auto;margin:0 auto 4px}
+.sheet .ck td{padding:0 6px;height:1.7em;font-style:italic;font-weight:700}
+.sheet .ck td.bx{width:1.7em;text-align:center;font-style:normal}
+.sheet .ttl{text-align:center;font-weight:700;font-style:italic;font-size:1.1em;margin-bottom:6px}
+.sheet .hrow{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:8px}
+.sheet .hl{width:90px;min-height:30px}
+.sheet .hc{flex:1;text-align:center;font-weight:700;font-size:.95em}
+.sheet .hr{width:190px;text-align:right;font-weight:700;font-size:.9em}
+.sheet .mrow{display:flex;justify-content:space-between;gap:10px;font-size:.9em;margin:3px 0}
+.sheet .abs th{height:2.2em}
+.sheet .abs th.l{text-align:left}
+.sheet .abs td{padding:0 3px;height:var(--rh,7mm);font-size:.82em;line-height:1.15}
+.sheet .abs td.nm{font-size:.88em}
+.sheet .abs td.d4,.sheet .abs th.d4{border-right-width:2px}
+.sheet .abs tr.fr td{height:10mm;font-size:.9em}
+.sheet .abs td.lbl{font-weight:700;text-align:center;font-size:.85em}
+.sheet .sg{margin-top:12px;font-weight:700;font-size:.95em}
+.sheet .cv{padding:2mm 0}
+.sheet .cvhd{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}
+.sheet .cvt1{font-weight:700}
+.sheet .ar{direction:rtl;font-family:Traditional Arabic,Simplified Arabic,Arial,sans-serif}
+.sheet .cvt1 .ar{font-size:1.6em;text-align:right}
+.sheet .cvt1 .sm{text-align:left;direction:ltr;font-size:.85em}
+.sheet .cvi td{padding:7px 8px;font-size:.95em}
+.sheet .cvi td.ti{text-align:center;font-weight:700;font-size:1.7em;padding:6px}
+.sheet .par{font-size:1.45em;line-height:2;text-align:justify;margin:28px 0}
+.sheet .cvp{margin:20px 0}
+.sheet .cvp th{background:#fff;font-style:normal;font-size:.95em;padding:6px}
+.sheet .cvp th.pt{font-size:1.5em}
+.sheet .cvp td{text-align:center;font-weight:700;padding:10px 4px}
+.sheet .ctd{font-size:1.4em;font-weight:700;text-decoration:underline;line-height:1.9;margin-top:24px}
+.sheet .cul{font-size:1.35em;line-height:1.9;margin:6px 0;padding-right:1.4em;padding-left:0}
+.sheet .adm{font-size:1.45em;font-weight:700;margin-top:30px;padding-left:14%;direction:rtl;text-align:left}
+.sheet .page{page-break-after:always;break-after:page}
+.sheet .page:last-child{page-break-after:auto;break-after:auto}
+@media screen{.sheet .page+.page{border-top:2px dashed #999;margin-top:24px;padding-top:24px}}
